@@ -1,0 +1,8 @@
+dispatch_id,region,part,agent,cost_usd,dispatch_date
+D101,APJ,Motherboard,Ravi,420,2026-11-02
+D102,EMEA,Battery,Anna,85,2026-11-03
+D103,APJ,Keyboard,Meera,40,2026-11-05
+D104,AMER,Motherboard,John,450,2026-11-05
+D105,APJ,Battery,Ravi,90,2026-11-08
+D106,EMEA,LCD Panel,Anna,210,2026-11-10
+D107,AMER,Keyboard,John,35,2026-11-12
