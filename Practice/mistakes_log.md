@@ -1,6 +1,6 @@
 # Mistakes Log
 
-**How to use**
+## How to use 
 - After each review, paste that day's block at the top of **Daily entries** (newest first).
 - On the **Redo on** date, re-solve each item from scratch without looking, then tick the box and add the result:
   - `- [x] ... → ✅ 2026-12-07`
