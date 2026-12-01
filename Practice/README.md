@@ -1,2 +1,3 @@
 # Daily Practice
 - [Day 01](day01_301126/) · SELECT/WHERE/ORDER BY + strings · SQL 2/2, Python 3/3 after review
+- [Day 02](day02_011226/) · GROUP BY/HAVING + lists, loops, functions · SQL 2/2, Python 1/1 after review
