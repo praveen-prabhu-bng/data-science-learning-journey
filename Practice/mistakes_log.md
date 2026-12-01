@@ -19,3 +19,10 @@
 - [ ] **[PY1 step 2](day01_301126/day01_python.ipynb):** output missed spaces (`Region:APJ|Part:...`). *Rule:* match the expected output exactly, character by character.
 - [ ] **[PY1 step 3](day01_301126/day01_python.ipynb):** needed a hint for `type()` / `int()`. *Rule:* check a value's type before doing maths with it; text from `split()` is always `str`.
 - [ ] **[PY1 step 1](day01_301126/day01_python.ipynb):** reused one name for two things and split the unstripped string. *Rule:* one name, one meaning (`clean` = stripped string, `parts` = list).
+
+### [Day 02](day02_011226/) · 2026-12-01 · GROUP BY/HAVING + lists, loops, functions · Redo on 2026-12-08
+- [ ] **[SQL1](day02_011226/day02_sql.sql):** CAST to `DECIMAL(3,2)` overflowed on 53.75. *Rule:* `DECIMAL(p,s)`: p = total digits, s = decimals, so digits before the point = p − s.
+- [ ] **[SQL2](day02_011226/day02_sql.sql):** filtered the `SUM` alias in `WHERE`, then used the alias in `HAVING` → "Invalid column name". *Rule:* WHERE = rows, HAVING = groups; order is FROM→WHERE→GROUP BY→HAVING→SELECT→ORDER BY, so only ORDER BY sees aliases.
+- [ ] **[PY1](day02_011226/day02_python.ipynb):** used `print()` instead of `return`, so no tuple came back. *Rule:* `return a, b, c` returns a tuple; print where you call the function.
+- [ ] **[PY1](day02_011226/day02_python.ipynb):** used `>=` for "above". *Rule:* "above" means `>`; read comparison words literally.
+- [ ] **[PY1](day02_011226/day02_python.ipynb):** looped over the global `part_costs` instead of the parameter `costs`. *Rule:* inside a function use only its parameters; test with a different input.
