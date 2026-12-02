@@ -26,3 +26,6 @@
 - [ ] **[PY1](day02_011226/day02_python.ipynb):** used `print()` instead of `return`, so no tuple came back. *Rule:* `return a, b, c` returns a tuple; print where you call the function.
 - [ ] **[PY1](day02_011226/day02_python.ipynb):** used `>=` for "above". *Rule:* "above" means `>`; read comparison words literally.
 - [ ] **[PY1](day02_011226/day02_python.ipynb):** looped over the global `part_costs` instead of the parameter `costs`. *Rule:* inside a function use only its parameters; test with a different input.
+
+### [Day 03](day03_021226/) · 2026-12-02 · INNER/LEFT JOIN + dicts & loops · Redo on 2026-12-09
+- [ ] **[PY1](day03_021226/day03_python.ipynb):** Needed hints: looped over agent_region to find a key (always hit 101); returned only the counts, with unmapped cases in the dict as "Not Mapped" instead of a separate list. *Rule:* Look up with dict.get(key), never a loop; store the lookup in a variable once; return several results as a tuple (return a, b).
