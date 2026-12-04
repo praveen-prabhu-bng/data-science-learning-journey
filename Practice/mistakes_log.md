@@ -29,3 +29,8 @@
 
 ### [Day 03](day03_021226/) · 2026-12-02 · INNER/LEFT JOIN + dicts & loops · Redo on 2026-12-09
 - [ ] **[PY1](day03_021226/day03_python.ipynb):** Needed hints: looped over agent_region to find a key (always hit 101); returned only the counts, with unmapped cases in the dict as "Not Mapped" instead of a separate list. *Rule:* Look up with dict.get(key), never a loop; store the lookup in a variable once; return several results as a tuple (return a, b).
+
+### [Day 04](day04_031226/) · 2026-12-03 · INNER/LEFT JOIN + Dictionaries & loops · Redo on 2026-12-10
+- [ ] **[SQL1](day04_031226/day04_sql.sql):** Used LEFT JOIN + WHERE agent_name IS NOT NULL instead of INNER JOIN; correct result but roundabout and fragile. *Rule:* Only matched rows wanted → INNER JOIN; if testing for "no match", check the join key IS NULL.
+- [ ] **[SQL2](day04_031226/day04_sql.sql):** Needed the question explained; attempt 1 had no status filter, so closed cases showed. *Rule:* In a LEFT JOIN, filters on the right table go in ON; in WHERE they drop unmatched rows and turn it into an INNER JOIN.
+- [ ] **[PY1](day04_031226/day04_python.ipynb):** Needed hints on combining duplicate keys (add, don't replace); wrote top-level prints instead of a function that returns. *Rule:* Accumulate with d[k] = d.get(k, 0) + v; "write a function" means def + return, test it in a separate call.
