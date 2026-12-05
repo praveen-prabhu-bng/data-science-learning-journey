@@ -34,3 +34,10 @@
 - [ ] **[SQL1](day04_031226/day04_sql.sql):** Used LEFT JOIN + WHERE agent_name IS NOT NULL instead of INNER JOIN; correct result but roundabout and fragile. *Rule:* Only matched rows wanted → INNER JOIN; if testing for "no match", check the join key IS NULL.
 - [ ] **[SQL2](day04_031226/day04_sql.sql):** Needed the question explained; attempt 1 had no status filter, so closed cases showed. *Rule:* In a LEFT JOIN, filters on the right table go in ON; in WHERE they drop unmatched rows and turn it into an INNER JOIN.
 - [ ] **[PY1](day04_031226/day04_python.ipynb):** Needed hints on combining duplicate keys (add, don't replace); wrote top-level prints instead of a function that returns. *Rule:* Accumulate with d[k] = d.get(k, 0) + v; "write a function" means def + return, test it in a separate call.
+
+### [Day 05](day05_041226/) · 2026-12-04 · Joins + aggregation + Functions (loops + dicts) · Redo on 2026-12-11
+- [ ] **[SQL1](day05_041226/day05_sql.sql):** Selected raw part_cost alongside GROUP BY region (error 8120). *Rule:* Every SELECT column must be in GROUP BY or inside an aggregate.
+- [ ] **[SQL1](day05_041226/day05_sql.sql):** Fixed 8120 by adding part_cost to GROUP BY, which split regions into 8 rows. *Rule:* Decide "what is one output row?" first; that alone is the GROUP BY.
+- [ ] **[SQL2](day05_041226/day05_sql.sql):** Looked up how to turn NULL into 0. *Rule:* After a LEFT JOIN, SUM/AVG/MIN/MAX over no match = NULL; wrap in COALESCE(..., 0).
+- [ ] **[PY1](day05_041226/day05_python.ipynb):** Needed a hint on accumulating totals into a dict. *Rule:* if key in d: d[key] += v, else: d[key] = v (or d[key] = d.get(key, 0) + v).
+- [ ] **[PY1](day05_041226/day05_python.ipynb):** Counted regions whose total ≥ threshold instead of dispatches. *Rule:* Check the unit the question counts (rows vs groups); row-level checks go in the loop over rows.
