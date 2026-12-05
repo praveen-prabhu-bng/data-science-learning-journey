@@ -3,3 +3,4 @@
 - [Day 02](day02_011226/) · GROUP BY/HAVING + lists, loops, functions · SQL 2/2, Python 1/1 after review
 - [Day 03](day03_021226/) · INNER/LEFT JOIN + dicts & loops · SQL 2/2, Python 1/1 after review
 - [Day 04](day04_031226/) · INNER/LEFT JOIN + Dictionaries & loops · SQL 1/2, Python 0/1 after review
+- [Day 05](day05_041226/) · Joins + aggregation + Functions (loops + dicts) · SQL 2/2, Python 1/1 after review
