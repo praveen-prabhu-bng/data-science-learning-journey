@@ -41,3 +41,8 @@
 - [ ] **[SQL2](day05_041226/day05_sql.sql):** Looked up how to turn NULL into 0. *Rule:* After a LEFT JOIN, SUM/AVG/MIN/MAX over no match = NULL; wrap in COALESCE(..., 0).
 - [ ] **[PY1](day05_041226/day05_python.ipynb):** Needed a hint on accumulating totals into a dict. *Rule:* if key in d: d[key] += v, else: d[key] = v (or d[key] = d.get(key, 0) + v).
 - [ ] **[PY1](day05_041226/day05_python.ipynb):** Counted regions whose total ≥ threshold instead of dispatches. *Rule:* Check the unit the question counts (rows vs groups); row-level checks go in the loop over rows.
+
+### [Day 06](day06_051226/) · 2026-12-05 · INNER/LEFT JOIN + aggregation + Functions with dicts and loops · Redo on 2026-12-12
+- [ ] **[SQL1](day06_051226/day06_sql.sql):** COUNT(a.agent_id) after LEFT JOIN counted joined rows (APJ 4 agents instead of 2). *Rule:* after a 1-to-many join, count the "one" side with COUNT(DISTINCT …).
+- [ ] **[SQL1](day06_051226/day06_sql.sql):** Looked up AVG and CAST; ROUND seemed to do nothing (AVG returns 6 decimals). *Rule:* CAST(AVG(x) AS DECIMAL(10,2)) sets the type and rounds; ROUND keeps the trailing zeros.
+- [ ] **[PY1](day06_051226/day06_python.ipynb):** Highest part was found by comparing single dispatch cost, not the part's total; correct only by coincidence. *Rule:* find the max on the aggregated value (total_cost[part]), not on the raw row.
