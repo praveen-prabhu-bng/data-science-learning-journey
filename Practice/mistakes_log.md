@@ -48,6 +48,7 @@
 - [ ] **[PY1](day06_051226/day06_python.ipynb):** Highest part was found by comparing single dispatch cost, not the part's total; correct only by coincidence. *Rule:* find the max on the aggregated value (total_cost[part]), not on the raw row.
 
 ### [Day 07](day07_061226/) · 2026-12-06 · Joins + aggregation + Functions with dicts and loops · Redo on 2026-12-13
+- [ ] **[SQL1](day07_061226/day07_sql.sql):** Correct, but needed a hint on turning NULL into 0 after a LEFT JOIN; grouped by name instead of the key. *Rule:* LEFT JOIN + aggregate → COUNT(right_table.col) and COALESCE(SUM(...), 0); GROUP BY the key column (engineer_id) plus the display columns.
 - [ ] **[PY1](day07_061226/day07_python.ipynb):** Found the top region from single dispatch cost inside the accumulation loop (right answer only by luck); needed hints on unpacking tuples and adding to a dict. *Rule:* Build the totals first, then compare them in a second loop; running total = d[k] = d.get(k, 0) + value.
 - [ ] **[Quiz Q1](day07_061226/day07_sql.sql):** Vague on WHERE vs HAVING. *Rule:* WHERE filters rows before GROUP BY; HAVING filters groups after it, so aggregates can't go in WHERE.
 - [ ] **[Quiz Q2](day07_061226/day07_sql.sql):** Counted engineers (4/6) instead of joined rows (7/9). *Rule:* A join returns one row per match; LEFT JOIN adds the unmatched left rows with NULLs.
