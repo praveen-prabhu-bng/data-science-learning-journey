@@ -46,3 +46,10 @@
 - [ ] **[SQL1](day06_051226/day06_sql.sql):** COUNT(a.agent_id) after LEFT JOIN counted joined rows (APJ 4 agents instead of 2). *Rule:* after a 1-to-many join, count the "one" side with COUNT(DISTINCT …).
 - [ ] **[SQL1](day06_051226/day06_sql.sql):** Looked up AVG and CAST; ROUND seemed to do nothing (AVG returns 6 decimals). *Rule:* CAST(AVG(x) AS DECIMAL(10,2)) sets the type and rounds; ROUND keeps the trailing zeros.
 - [ ] **[PY1](day06_051226/day06_python.ipynb):** Highest part was found by comparing single dispatch cost, not the part's total; correct only by coincidence. *Rule:* find the max on the aggregated value (total_cost[part]), not on the raw row.
+
+### [Day 07](day07_061226/) · 2026-12-06 · Joins + aggregation + Functions with dicts and loops · Redo on 2026-12-13
+- [ ] **[PY1](day07_061226/day07_python.ipynb):** Found the top region from single dispatch cost inside the accumulation loop (right answer only by luck); needed hints on unpacking tuples and adding to a dict. *Rule:* Build the totals first, then compare them in a second loop; running total = d[k] = d.get(k, 0) + value.
+- [ ] **[Quiz Q1](day07_061226/day07_sql.sql):** Vague on WHERE vs HAVING. *Rule:* WHERE filters rows before GROUP BY; HAVING filters groups after it, so aggregates can't go in WHERE.
+- [ ] **[Quiz Q2](day07_061226/day07_sql.sql):** Counted engineers (4/6) instead of joined rows (7/9). *Rule:* A join returns one row per match; LEFT JOIN adds the unmatched left rows with NULLs.
+- [ ] **[Quiz Q3](day07_061226/day07_sql.sql):** Gave no fix for the WHERE filter on the right table of a LEFT JOIN. *Rule:* Put the filter in the ON clause, or WHERE turns the query into an INNER JOIN.
+- [ ] **[Quiz Q4](day07_061226/day07_sql.sql):** Said str is mutable. *Rule:* str is immutable (methods return a new string); list is mutable.
