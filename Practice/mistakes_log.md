@@ -54,3 +54,8 @@
 - [ ] **[Quiz Q2](day07_061226/day07_sql.sql):** Counted engineers (4/6) instead of joined rows (7/9). *Rule:* A join returns one row per match; LEFT JOIN adds the unmatched left rows with NULLs.
 - [ ] **[Quiz Q3](day07_061226/day07_sql.sql):** Gave no fix for the WHERE filter on the right table of a LEFT JOIN. *Rule:* Put the filter in the ON clause, or WHERE turns the query into an INNER JOIN.
 - [ ] **[Quiz Q4](day07_061226/day07_sql.sql):** Said str is mutable. *Rule:* str is immutable (methods return a new string); list is mutable.
+
+### [Day 08](day08_071226/) · 2026-12-07 · Multi-table joins + List/dict comprehensions · Redo on 2026-12-14
+- [ ] **[SQL2](day08_071226/day08_sql.sql):** Started FROM dispatches, so East (no dispatches) was missing; then joined parts before dispatches ("could not be bound"); SUM gave NULL for East. *Rule:* Start FROM the table whose rows must all appear and LEFT JOIN outward along the key chain; wrap SUM in ISNULL(..., 0).
+- [ ] **[PY1](day08_071226/day08_python.ipynb):** Needed hints for the dict comprehension syntax and used SQL CAST instead of round(). *Rule:* {key: value for ...} builds a dict; round(x, 2) for rounding in Python.
+- [ ] **[PY1](day08_071226/day08_python.ipynb):** Filtered with reg == reg, which is always True, so the region filter did nothing. *Rule:* Compare the loop variable with the parameter, and give them clearly different names.
