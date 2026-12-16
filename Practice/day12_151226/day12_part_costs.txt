@@ -1,0 +1,10 @@
+part,cost
+Battery,85.50
+Keyboard,40.00
+Battery,92.25
+LCD Panel,n/a
+Motherboard,310.00
+Keyboard
+
+Fan,25.75
+Battery,abc
