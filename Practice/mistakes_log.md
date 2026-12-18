@@ -76,9 +76,15 @@
 - [ ] **[PY1](day11_101226/day11_python.ipynb):** Needed hints on the basics: '\n' left after split, file values are str (int/float), ValueError. *Rule:* line.strip().split(','); convert before doing maths; int()/float() on bad text raise ValueError.
 - [ ] **[PY1](day11_101226/day11_python.ipynb):** Ignored skip_header and used global file_path; compared skip_header to "True" (a string); rounded inputs, then pieces, instead of the whole total. *Rule:* A function uses only its parameters; booleans go straight into conditions (if flag:); round once, wrapping the whole sum.
 
-### [Day 12](day12_111226/) · 2026-12-11 · Date functions + CASE WHEN + File reading + error handling · Redo on 2026-12-18
+### [Day 12](day12_171226/) · 2026-12-11 · Date functions + CASE WHEN + File reading + error handling · Redo on 2026-12-18
 - [ ] **[SQL1](day12_111226/day12_sql.sql):** Used FORMAT(date, 'MMM YYYY'), which prints "Nov YYYY". *Rule:* FORMAT codes are case-sensitive: yyyy = year, MMM = month name, mm = minutes.
 - [ ] **[SQL2](day12_111226/day12_sql.sql):** Needed a hint to reuse the Breaches alias in the same SELECT; ROUND missing its 2nd argument; int/int division before *100.0. *Rule:* Wrap in a subquery to reuse aliases; ROUND(x, 1); put 100.0 before the division.
 - [ ] **[SQL2](day12_111226/day12_sql.sql):** Grouped by dispatch_id and dates, giving one row per dispatch, and the CASE wasn't wrapped in SUM. *Rule:* GROUP BY only the reporting level (region, sla_days); count flags with SUM(CASE ... THEN 1 ELSE 0 END).
 - [ ] **[PY1](day12_111226/day12_python.ipynb):** New to try/except; attempt 1 used a bare except and needed the reference answer. *Rule:* Keep only the risky line in try and catch the named error (ValueError, FileNotFoundError).
 - [ ] **[PY1](day12_111226/day12_python.ipynb):** Attempt 2 counted the blank line as bad ("".split(",") = ['']), had no FileNotFoundError handling and didn't round the totals. *Rule:* Strip, then if not line: continue before the try; wrap open() in try/except FileNotFoundError with return {}, 0; round each total once at return.
+
+### [Day 13](day13_181226/) · 2026-12-17 · Window functions: running totals + CTE + pandas filter/select · Redo on 2026-12-24
+- [ ] **[SQL1](day13_161226/day13_sql.sql):** Needed window function syntax explained before attempting. *Rule:* SUM(col) OVER (ORDER BY ...) = running total; add a unique column (id) to the ORDER BY inside OVER to break ties.
+- [ ] **[SQL2](day13_161226/day13_sql.sql):** Needed CTE explained; used a window function with GROUP BY (error); 2 dp instead of 1. *Rule:* Group in a CTE, then apply window functions; PARTITION BY with ORDER BY = running total, PARTITION BY only = group total.
+- [ ] **[SQL2](day13_161226/day13_sql.sql):** Unsure how to reuse an alias. *Rule:* An alias can't be reused in the same SELECT — repeat the expression or add another CTE step.
+- [ ] **[PY1](day13_161226/day13_python.ipynb):** Needed the question clarified and pandas basics explained. *Rule:* df.loc[(cond1) & (cond2), [cols]] filters and selects in one step; .sort_values(col, ascending=False).
