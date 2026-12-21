@@ -88,3 +88,9 @@
 - [ ] **[SQL2](day13_161226/day13_sql.sql):** Needed CTE explained; used a window function with GROUP BY (error); 2 dp instead of 1. *Rule:* Group in a CTE, then apply window functions; PARTITION BY with ORDER BY = running total, PARTITION BY only = group total.
 - [ ] **[SQL2](day13_161226/day13_sql.sql):** Unsure how to reuse an alias. *Rule:* An alias can't be reused in the same SELECT — repeat the expression or add another CTE step.
 - [ ] **[PY1](day13_161226/day13_python.ipynb):** Needed the question clarified and pandas basics explained. *Rule:* df.loc[(cond1) & (cond2), [cols]] filters and selects in one step; .sort_values(col, ascending=False).
+
+### [Day 14](day14_191226/) · 2026-12-19 · Subqueries + date functions + File reading + error handling · Redo on 2026-12-26
+- [ ] **[SQL1](day14_191226/day14_sql.sql):** Used AVG() OVER(PARTITION BY) inside a scalar subquery → "returned more than 1 value". *Rule:* scalar subquery must return 1 row × 1 col; correlated WHERE + plain AVG() already gives the per-group value.
+- [ ] **[SQL1](day14_191226/day14_sql.sql):** Wrote "NOV 2026" in double quotes. *Rule:* single quotes for text/dates; double quotes or [brackets] for names.
+- [ ] **[SQL1](day14_191226/day14_sql.sql):** Filtered dates with FORMAT(close_date,'MMM yyyy') (needed hint). *Rule:* use a half-open range on the raw date: >= start AND < next period's start.
+- [ ] **[PY1](day14_191226/day14_python.ipynb):** Error message used global bad_path instead of the path parameter. *Rule:* inside a function use only its parameters/locals, never test-cell globals.
