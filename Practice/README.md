@@ -12,3 +12,4 @@
 - [Day 11](day11_101226/) · Date functions (DATEDIFF, FORMAT, ISNULL) + File reading & try/except · SQL 2/2, Python 1/1 after review
 - [Day 12](day12_171226/) · Date functions + CASE WHEN + File reading + error handling · SQL 0/2, Python 0/1 after review
 - [Day 13](day13_181226/) · Window functions: running totals + CTE + pandas filter/select · SQL 2/2, Python 1/1 after review
+- [Day 14](day14_191226/) · Subqueries + date functions + File reading + error handling · SQL 1/1, Python 1/1 after review
