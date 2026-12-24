@@ -94,3 +94,8 @@
 - [ ] **[SQL1](day14_191226/day14_sql.sql):** Wrote "NOV 2026" in double quotes. *Rule:* single quotes for text/dates; double quotes or [brackets] for names.
 - [ ] **[SQL1](day14_191226/day14_sql.sql):** Filtered dates with FORMAT(close_date,'MMM yyyy') (needed hint). *Rule:* use a half-open range on the raw date: >= start AND < next period's start.
 - [ ] **[PY1](day14_191226/day14_python.ipynb):** Error message used global bad_path instead of the path parameter. *Rule:* inside a function use only its parameters/locals, never test-cell globals.
+
+### [Day 15](day15_221226/) · 2026-12-22 · CTEs + ROW_NUMBER() + Intro NumPy (vectorised ops, boolean masks) · Redo on 2026-12-29
+- [ ] **[SQL1](day15_221226/day15_sql.sql):** Aliased the column total_part_cost instead of the asked total_cost; used SELECT * in the final query. *Rule:* Name columns exactly as asked and list them explicitly in the final SELECT.
+- [ ] **[SQL2](day15_221226/day15_sql.sql):** Needed a hint on ROW_NUMBER(); added an unneeded GROUP BY/SUM and repeated region in the window ORDER BY; tie note didn't say what to change. *Rule:* Top-N per group = ROW_NUMBER() OVER (PARTITION BY grp ORDER BY val DESC) in a CTE, filter rn = 1 outside; window functions need no GROUP BY; use RANK()/DENSE_RANK() to keep ties.
+- [ ] **[PY1](day15_221226/day15_python.ipynb):** Computed (costs + hours) * rate instead of costs + hours * rate; left two lines whose results were thrown away; needed hints on array conversion and masks. *Rule:* Check operator precedence against the business formula; array > number gives a boolean mask, mask.sum() counts and arr[mask] filters.
